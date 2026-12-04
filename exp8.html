@@ -1,0 +1,231 @@
+<!doctype html> 
+
+<html lang="en"> 
+
+<head> 
+
+  <meta charset="utf-8"> 
+
+  <meta name="viewport" content="width=device-width, initial-scale=1"> 
+
+  <title>Student Portal</title> 
+
+<style> 
+
+*{ 
+
+  box-sizing:border-box 
+
+} 
+
+body{ 
+
+  margin:0; 
+
+  font-family:Arial,sans-serif; 
+
+  background:#f4f7fb; 
+
+  color:#172033; 
+
+} 
+
+header{ 
+
+  background:#183b56; 
+
+  color:white; 
+
+  padding:20px 
+
+} 
+
+nav{ 
+
+  display:flex; 
+
+  gap:16px; 
+
+  flex-wrap:wrap; 
+
+  background:#dce8f0; 
+
+  padding:14px 
+
+} 
+
+nav a{ 
+
+  color:#183b56; 
+
+} 
+
+main{ 
+
+  max-width:1000px; 
+
+  margin:24px auto; 
+
+  padding:0 16px; 
+
+} 
+
+.grid{ 
+
+  display:grid; 
+
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); 
+
+  gap:16px; 
+
+} 
+
+.card{ 
+
+  background:white; 
+
+  border:1px solid #d5dee7; 
+
+  border-radius:10px; 
+
+  padding:18px 
+
+} 
+
+.button{ 
+
+  padding:10px 14px; 
+
+  background:#176b87; 
+
+  color:white; 
+
+  border:0; 
+
+  border-radius:6px; 
+
+  cursor:pointer 
+
+} 
+
+label{ 
+
+  display:block; 
+
+  margin:8px 0 4px; 
+
+} 
+
+input,textarea{ 
+
+  width:100%; 
+
+  padding:9px; 
+
+  border:1px solid #aebdca; 
+
+  border-radius:5px; 
+
+} 
+
+#feedback{ 
+
+  font-weight:bold; 
+
+} 
+
+</style> 
+
+</head> 
+
+<body> 
+
+<header><h1>Student Portal</h1><p>Access courses, notices, and support.</p></header> 
+
+<nav aria-label="Main navigation"><a href="#dashboard">Dashboard</a><a href="#courses">Courses</a><a href="#support">Support</a></nav> 
+
+<main> 
+
+  <section id="dashboard"> 
+
+    <h2>Dashboard</h2> 
+
+    <div class="grid"> 
+
+    <article class="card"> 
+
+      <h3>My Courses</h3> 
+
+      <p>View enrolled courses and learning resources.</p> 
+
+      <button class="button" onclick="showMessage('Course list opened (demo).')">View courses</button> 
+
+    </article> 
+
+    <article class="card"> 
+
+      <h3>Announcements</h3> 
+
+      <p>Lab assessment is scheduled this month.</p> 
+
+      <button class="button" onclick="showMessage('All announcements opened (demo).')">Read notices</button> 
+
+    </article> 
+
+  </div> 
+
+</section> 
+
+  <section id="courses"> 
+
+    <h2>Course Summary</h2> 
+
+    <p>HTML5 · CSS3 · Bootstrap · Web Publishing</p> 
+
+  </section> 
+
+  <section id="support" class="card"> 
+
+    <h2>Feedback</h2><form id="feedbackForm"> 
+
+      <label for="message">Your message</label> 
+
+      <textarea id="message" required rows="3"></textarea> 
+
+      <p> 
+
+        <button class="button" type="submit">Send feedback</button> 
+
+      </p> 
+
+    </form> 
+
+    <p id="feedback" role="status" aria-live="polite"></p> 
+
+  </section> 
+
+</main> 
+
+<script> 
+
+function showMessage(message) 
+
+{ 
+
+document.querySelector("#feedback").textContent=message 
+
+} 
+
+document.querySelector("#feedbackForm").addEventListener("submit",function(e) 
+
+{ 
+
+e.preventDefault(); 
+
+showMessage("Thank you. Your demo feedback has been recorded on this page.")}); 
+
+</script> 
+
+</body> 
+
+</html> 

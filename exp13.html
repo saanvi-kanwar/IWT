@@ -1,0 +1,151 @@
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+<head> 
+
+    <meta charset="utf-8"> 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1"> 
+
+    <title>Product Cards — Box Model</title> 
+
+    <style> 
+
+    *{ 
+
+        box-sizing:border-box; 
+
+    } 
+
+    body{ 
+
+        font-family:Arial,sans-serif; 
+
+        margin:30px; 
+
+        background:#f4f7fb; 
+
+        color:#172033 
+
+    } 
+
+    .products{ 
+
+        display:flex; 
+
+        flex-wrap:wrap; 
+
+        gap:20px; 
+
+    } 
+
+    .card{ 
+
+        width:260px; 
+
+        min-height:300px; 
+
+        padding:20px; 
+
+        margin:4px; 
+
+        border:2px solid #cbd5e1; 
+
+        border-radius:12px; 
+
+        background:white; 
+
+    }   
+
+    .card img{ 
+
+        width:90%; 
+
+        height:150px; 
+
+        object-fit:cover; 
+
+        border-radius:7px; 
+
+    } 
+
+    .price{ 
+
+        font-weight:bold; 
+
+        color:#166534; 
+
+        } 
+
+    button{ 
+
+        padding:10px 14px; 
+
+        border:0; 
+
+        border-radius:5px; 
+
+        background:#17324d; 
+
+        color:white; 
+
+    } 
+
+ 
+
+    </style> 
+
+</head> 
+
+<body> 
+
+<h1>Product Cards</h1> 
+
+<div class="products"> 
+
+<article class="card"><img src="notebook13.jpg" alt="Notebook product"> 
+
+    <h2>Notebook</h2> 
+
+    <p>Hard-cover study notebook.</p> 
+
+    <p class="price">₹120</p> 
+
+    <button type="button">View details</button> 
+
+</article> 
+
+<article class="card"> 
+
+    <img src="backpack13.jpg" alt="Backpack product"> 
+
+    <h2>Backpack</h2> 
+
+    <p>Everyday college backpack.</p> 
+
+    <p class="price">₹850</p> 
+
+    <button type="button">View details</button> 
+
+</article> 
+
+<article class="card"> 
+
+    <img src="waterbottle13.jpg" alt="Reusable water bottle"> 
+
+    <h2>Water Bottle</h2> 
+
+    <p>Reusable stainless-steel bottle.</p> 
+
+    <p class="price">₹350</p> 
+
+    <button type="button">View details</button> 
+
+</article> 
+
+</div> 
+
+</body> 
+
+</html> 
