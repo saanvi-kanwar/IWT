@@ -1,0 +1,107 @@
+<!doctype html> 
+
+<html lang="en"> 
+
+<head> 
+
+    <meta charset="utf-8"> 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1"> 
+
+    <title>Maintained College Website</title> 
+
+<style> 
+
+body{ 
+
+    font-family:Arial,sans-serif; 
+
+    max-width:800px; 
+
+    margin:30px auto; 
+
+    padding:0 16px; 
+
+    line-height:1.6; 
+
+} 
+
+nav a{ 
+
+    margin-right:12px; 
+
+} 
+
+img{ 
+
+    max-width:100%; 
+
+    height:auto; 
+
+} 
+
+</style> 
+
+</head> 
+
+<body> 
+
+<header> 
+
+    <h1>College Updates</h1> 
+
+    <nav aria-label="Main"> 
+
+    <a href="#updates">Updates</a> 
+
+    <a href="#resources">Resources</a> 
+
+</nav> 
+
+</header> 
+
+<main> 
+
+    <section id="updates"> 
+
+        <h2>Latest Update</h2> 
+
+        <p id="announcement">The student project showcase will take place this semester.</p> 
+
+        <button id="edit" type="button">Update announcement</button> 
+
+    </section> 
+
+<section id="resources"> 
+
+    <h2>Resources</h2> 
+
+    <ul> 
+
+        <li> 
+
+            <a href="https://validator.w3.org/">HTML Validator</a> 
+
+        </li> 
+
+        <li> 
+
+            <a href="https://jigsaw.w3.org/css-validator/">CSS Validator</a> 
+
+        </li> 
+
+    </ul> 
+
+</section> 
+
+</main> 
+
+<script> 
+
+document.querySelector('#edit').addEventListener('click',()=>{document.querySelector('#announcement').textContent='Announcement updated: please check the department notice board for details.'}); 
+
+</script> 
+
+</body> 
+
+</html>
