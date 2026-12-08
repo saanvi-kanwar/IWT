@@ -3,11 +3,100 @@
 <html>
 <head>
     <title>Student Profile</title>
-    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            width: 450px;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 12px #cccccc;
+        }
+
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        .profile {
+            background-color: #e8f0fe;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .profile h2::after {
+            content: " ✔";
+            color: green;
+        }
+
+        a {
+            text-decoration: none;
+            color: blue;
+            font-weight: bold;
+        }
+
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        li:first-child {
+            color: blue;
+            font-weight: bold;
+        }
+
+        li:nth-child(2) {
+            color: green;
+        }
+
+        li:hover {
+            background-color: #dce6f7;
+        }
+
+        li::before {
+            content: "➤ ";
+            color: orange;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+            transform: scale(1.05);
+        }
+
+        button::after {
+            content: " →";
+        }
+    </style>
 </head>
+
 <body>
 
     <div class="container">
+
         <h1>Student Profile</h1>
 
         <div class="profile">
@@ -17,17 +106,17 @@
             <a href="#">View Profile</a>
         </div>
 
-        <div class="skills">
-            <h2>My Skills</h2>
-            <ul>
-                <li>C Programming</li>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>Problem Solving</li>
-            </ul>
-        </div>
+        <h2>My Skills</h2>
+
+        <ul>
+            <li>C Programming</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Problem Solving</li>
+        </ul>
 
         <button>Contact Me</button>
+
     </div>
 
 </body>
