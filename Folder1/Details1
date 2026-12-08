@@ -1,0 +1,67 @@
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools. 
+
+Theory: 
+
+Client-Server Architecture 
+
+Client-server architecture is a network model in which a client requests services or resources from a server. The client is usually a web browser, while the server stores and provides webpages, images, files and other resources. 
+
+The client sends a request to the server, and the server processes the request and sends back a response. 
+
+Working of Client-Server Architecture 
+
+The user enters a website URL in the browser. 
+
+The browser sends an HTTP request to the web server. 
+
+The server processes the request. 
+
+The server sends an HTTP response. 
+
+The browser displays the webpage to the user. 
+
+HTTP (Hypertext Transfer Protocol) 
+
+HTTP is a communication protocol used for transferring data between a web browser and a web server. 
+
+Common HTTP Methods: 
+
+GET: Retrieves data from the server. 
+
+POST: Sends data to the server. 
+
+PUT: Updates existing data. 
+
+DELETE: Deletes data. 
+
+Common HTTP Status Codes: 
+
+200 – OK (Request successful) 
+
+301 – Moved Permanently 
+
+400 – Bad Request 
+
+404 – Not Found 
+
+500 – Internal Server Error 
+
+Browser Developer Tools 
+
+Browser Developer Tools are built-in browser utilities used to inspect, debug and analyze webpages. 
+
+The Network tab helps us observe: 
+
+Request URL 
+
+Request Method 
+
+Status Code 
+
+Request Headers 
+
+Response Headers 
+
+Response Data 
+
+ 
